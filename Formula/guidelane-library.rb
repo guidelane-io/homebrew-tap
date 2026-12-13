@@ -2,23 +2,23 @@
 class GuidelaneLibrary < Formula
   desc "Server that keeps one shared Guidelane Studio library on your own network"
   homepage "https://github.com/guidelane-io/guidelane-library"
-  version "1.5.5"
+  version "1.5.7"
   # The binary is proprietary, under the Guidelane Library license in EULA.txt.
   license :cannot_represent
 
   on_macos do
-    url "https://downloads.guidelane.io/library/1.5.5/guidelane-library-1.5.5-universal-apple-darwin.tar.gz"
-    sha256 "d13bbf776d56eaea612936633ab90ace808e903f0ac063f779203ef19ece1b99"
+    url "https://downloads.guidelane.io/library/1.5.7/guidelane-library-1.5.7-universal-apple-darwin.tar.gz"
+    sha256 "962148c288ad0ac0fd3ecd8657d40dcfe1db6924810b93e38bba05d3671f7315"
   end
 
   on_linux do
     on_intel do
-      url "https://downloads.guidelane.io/library/1.5.5/guidelane-library-1.5.5-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "08891d2b24dd9852a010631c3df27d8a4c69d3b8b00e42b426074f926dae761c"
+      url "https://downloads.guidelane.io/library/1.5.7/guidelane-library-1.5.7-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f7a4f6e88779796e3b4d35a7152cef28ef5d1a3a93ea86ad25f652f43221b39e"
     end
     on_arm do
-      url "https://downloads.guidelane.io/library/1.5.5/guidelane-library-1.5.5-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "251665d5fe71f8f93931ddbf7da87a3dad442b4a63e193bb819352ad275d53ce"
+      url "https://downloads.guidelane.io/library/1.5.7/guidelane-library-1.5.7-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6652c90e65358f077ef2383bc11a2582fcc70c62ac3affb496b2a6296e75e86a"
     end
   end
 
